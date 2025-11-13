@@ -1,0 +1,42 @@
+/* src/pages/ReportItemPage.css */
+/* BUAT FILE BARU INI */
+
+.report-type-selector {
+  display: flex;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-main);
+}
+
+.type-button {
+  flex: 1; /* Kedua tombol berbagi ruang yang sama */
+  padding: 15px;
+  border: none;
+  background-color: transparent;
+  color: var(--text-muted);
+  font-size: 1.1em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Gaya tombol non-aktif saat di-hover */
+.type-button:hover:not(.active-lost):not(.active-found) {
+  background-color: var(--bg-card);
+  color: var(--text-light);
+}
+
+/* Gaya tombol aktif */
+.type-button.active-lost {
+  background-color: var(--accent-lost);
+  color: white;
+  box-shadow: 0 4px 10px rgba(239, 68, 68, 0.2);
+}
+
+.type-button.active-found {
+  background-color: var(--accent-found);
+  color: white;
+  box-shadow: 0 4px 10px rgba(16, 185, 129, 0.2);
+}

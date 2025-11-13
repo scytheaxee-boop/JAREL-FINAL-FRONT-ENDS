@@ -1,0 +1,136 @@
+/* src/index.css */
+
+/* Definisikan Palet Warna Utama */
+:root {
+  --bg-main: #1a1f2c;      /* Background utama (lebih gelap) */
+  --bg-card: #242a38;      /* Background kartu/navbar (sedikit lebih terang) */
+  --bg-input: #1a1f2c;      /* Background input */
+  --border-color: #3e4a61;  /* Warna border */
+  
+  --text-light: #f0f3f8;     /* Teks utama (putih pudar) */
+  --text-muted: #a0aec0;    /* Teks sekunder (abu-abu) */
+  
+  --accent-lost: #EF4444;   /* Merah Ruby */
+  --accent-found: #10B981;  /* Hijau Emerald */
+  --accent-action: #3B82F6; /* Biru Aksi */
+  --accent-archive: #F59E0B; /* Emas/Amber untuk Arsip */
+}
+
+/* Reset Dasar & Font */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  background-color: var(--bg-main);
+  color: var(--text-light);
+  padding: 20px;
+}
+
+#root {
+  max-width: 960px;
+  margin: 0 auto;
+  background-color: var(--bg-card);
+  padding: 20px 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  border: 1px solid var(--border-color);
+}
+
+/* Scrollbar Mewah */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-main);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #5a6a8a;
+}
+
+/* Judul */
+h1 {
+  font-size: 2.8em;
+  text-align: center;
+  margin-bottom: 20px;
+  color: var(--text-light);
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+h2 {
+  font-size: 2em;
+  border-bottom: 2px solid var(--border-color);
+  padding-bottom: 10px;
+  margin-top: 20px;
+  margin-bottom: 25px;
+  color: var(--text-light);
+  font-weight: 600;
+}
+h3, h4 {
+  color: var(--text-light);
+  font-weight: 600;
+}
+
+p {
+  color: var(--text-muted);
+}
+
+/* Gaya Form Global */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+textarea,
+select {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background-color: var(--bg-input);
+  color: var(--text-light);
+  font-size: 1em;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  border-color: var(--accent-action);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+}
+
+textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--text-muted);
+  font-weight: 500;
+  font-size: 0.9em;
+}
+
+button {
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1em;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+button:disabled {
+  background-color: #3e4a61;
+  color: #a0aec0;
+  cursor: not-allowed;
+}

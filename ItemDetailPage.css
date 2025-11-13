@@ -1,0 +1,157 @@
+/* src/pages/ItemDetailPage.css */
+.item-detail-container {
+  background-color: var(--bg-main);
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+  margin-top: 30px;
+}
+
+/* Header (Foto + Info Utama) */
+.detail-header {
+  display: flex;
+  gap: 30px;
+  padding-bottom: 25px;
+  margin-bottom: 25px;
+  border-bottom: 2px solid var(--border-color);
+}
+.detail-photo {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid var(--border-color);
+  background-color: var(--bg-card);
+  flex-shrink: 0;
+}
+.detail-header-info {
+  flex: 1;
+}
+.item-detail-title {
+  color: var(--text-light);
+  margin-bottom: 15px;
+  font-size: 2.5em;
+  font-weight: 700;
+  word-break: break-word;
+}
+.detail-header-info p {
+  font-size: 1.1em;
+  margin-bottom: 10px;
+  color: var(--text-light);
+}
+.detail-header-info p strong {
+  color: var(--text-muted);
+  width: 150px;
+  display: inline-block;
+  font-weight: 500;
+}
+
+/* Grid Detail */
+.detail-grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+.detail-section {
+  background-color: var(--bg-card);
+  padding: 20px 25px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+}
+.detail-section h3 {
+  font-size: 1.6em;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 10px;
+  color: var(--text-light);
+}
+.detail-section p {
+  font-size: 1.05em;
+  color: var(--text-light);
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+.detail-section p strong {
+  color: var(--text-muted);
+  margin-right: 5px;
+  display: block;
+  font-size: 0.9em;
+  margin-bottom: 3px;
+  font-weight: 500;
+}
+.detail-description strong {
+  margin-bottom: 5px;
+}
+.detail-grid-double {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+.detail-grid-double p {
+  margin-bottom: 0;
+}
+
+/* Status & Tipe */
+.detail-type-lost { color: var(--accent-lost); font-weight: 700; }
+.detail-type-found { color: var(--accent-found); font-weight: 700; }
+.detail-status-active { color: var(--accent-archive); font-weight: 700; }
+.detail-status-resolved { color: #a0aec0; font-weight: 700; }
+
+/* Kontainer Tombol Aksi */
+.detail-actions-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 30px;
+  border-top: 1px solid var(--border-color);
+  padding-top: 20px;
+}
+.back-to-home-link {
+  margin-top: 0;
+  text-align: left;
+}
+.back-to-home-link button {
+  background-color: var(--accent-action);
+  color: white;
+}
+.back-to-home-link button:hover { background-color: #2563eb; }
+
+/* Tombol Hapus */
+.button-delete {
+  background-color: var(--accent-lost);
+  color: white;
+  font-weight: 600;
+}
+.button-delete:hover {
+  background-color: #c23131;
+}
+
+/* Halaman Tidak Ditemukan */
+.item-detail-not-found {
+  text-align: center;
+  padding: 50px;
+}
+.item-detail-not-found h2 { color: var(--accent-lost); }
+
+/* Layout Mobile */
+@media (max-width: 900px) {
+  .detail-grid-container {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 768px) {
+  .detail-header {
+    flex-direction: column;
+    align-items: center;
+  }
+  .detail-photo {
+    width: 100%;
+    height: auto;
+    max-height: 300px;
+  }
+}
+@media (max-width: 600px) {
+  .detail-grid-double {
+    grid-template-columns: 1fr;
+  }
+}
